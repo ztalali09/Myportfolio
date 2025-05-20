@@ -307,7 +307,7 @@ onUnmounted(() => {
 .style-section {
   position: relative;
   width: 100%;
-  min-height: 300vh !important; /* Force more scroll space */
+  min-height: 105vh !important;
   color: white;
   font-family: 'HK Grotesk', sans-serif;
 }
