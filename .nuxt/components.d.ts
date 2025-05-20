@@ -16,6 +16,7 @@ interface _GlobalComponents {
     'ApproachSection': typeof import("../components/ApproachSection.vue")['default']
     'ClientsSection': typeof import("../components/ClientsSection.vue")['default']
     'ExpertiseSection': typeof import("../components/ExpertiseSection.vue")['default']
+    'Footer': typeof import("../components/Footer.vue")['default']
     'HeroSection': typeof import("../components/HeroSection.vue")['default']
     'LoadingScreen': typeof import("../components/LoadingScreen.vue")['default']
     'Navigation': typeof import("../components/Navigation.vue")['default']
@@ -117,6 +118,7 @@ interface _GlobalComponents {
     'LazyApproachSection': LazyComponent<typeof import("../components/ApproachSection.vue")['default']>
     'LazyClientsSection': LazyComponent<typeof import("../components/ClientsSection.vue")['default']>
     'LazyExpertiseSection': LazyComponent<typeof import("../components/ExpertiseSection.vue")['default']>
+    'LazyFooter': LazyComponent<typeof import("../components/Footer.vue")['default']>
     'LazyHeroSection': LazyComponent<typeof import("../components/HeroSection.vue")['default']>
     'LazyLoadingScreen': LazyComponent<typeof import("../components/LoadingScreen.vue")['default']>
     'LazyNavigation': LazyComponent<typeof import("../components/Navigation.vue")['default']>
@@ -224,6 +226,7 @@ export const AnimatedText: typeof import("../components/AnimatedText.vue")['defa
 export const ApproachSection: typeof import("../components/ApproachSection.vue")['default']
 export const ClientsSection: typeof import("../components/ClientsSection.vue")['default']
 export const ExpertiseSection: typeof import("../components/ExpertiseSection.vue")['default']
+export const Footer: typeof import("../components/Footer.vue")['default']
 export const HeroSection: typeof import("../components/HeroSection.vue")['default']
 export const LoadingScreen: typeof import("../components/LoadingScreen.vue")['default']
 export const Navigation: typeof import("../components/Navigation.vue")['default']
@@ -325,6 +328,7 @@ export const LazyAnimatedText: LazyComponent<typeof import("../components/Animat
 export const LazyApproachSection: LazyComponent<typeof import("../components/ApproachSection.vue")['default']>
 export const LazyClientsSection: LazyComponent<typeof import("../components/ClientsSection.vue")['default']>
 export const LazyExpertiseSection: LazyComponent<typeof import("../components/ExpertiseSection.vue")['default']>
+export const LazyFooter: LazyComponent<typeof import("../components/Footer.vue")['default']>
 export const LazyHeroSection: LazyComponent<typeof import("../components/HeroSection.vue")['default']>
 export const LazyLoadingScreen: LazyComponent<typeof import("../components/LoadingScreen.vue")['default']>
 export const LazyNavigation: LazyComponent<typeof import("../components/Navigation.vue")['default']>

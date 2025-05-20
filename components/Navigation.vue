@@ -62,11 +62,15 @@ const links = [
   },
   {
     title: "Expertise",
-    href: "#services"
+    href: "#expertise"
   },
   {
     title: "Services",
-    href: ".style-section"
+    href: "#services"
+  },
+  {
+    title: "Contact",
+    href: "/contact"
   }
 ];
 
@@ -96,6 +100,9 @@ const handleLinkClick = (event) => {
   if (href === '/') {
     // Redirection vers la page d'accueil
     window.location.href = '/';
+  } else if (href === '/contact') {
+    // Redirection vers la page de contact
+    window.location.href = '/contact';
   } else {
     const element = document.querySelector(href);
     if (element) {
