@@ -1,40 +1,47 @@
 <template>
-  <div 
-    class="navigation-overlay"
-    :class="{ 'active': isActive }"
-    @mouseleave="handleMouseLeave"
-  >
-    <div class="navigation-content">
-      <nav class="nav-links">
-        <div v-for="(link, i) in links" :key="i" class="link-container">
-          <div 
-            class="link-wrapper"
-            :style="{ 
-              transitionDelay: `${0.1 * i}s`
-            }"
-          >
+  <div>
+    <div class="navigation-logo">
+      <NuxtLink to="/">
+        <img src="/logo-talali.png" alt="Logo Talali" class="logo-img" />
+      </NuxtLink>
+    </div>
+    <div 
+      class="navigation-overlay"
+      :class="{ 'active': isActive }"
+      @mouseleave="handleMouseLeave"
+    >
+      <div class="navigation-content">
+        <nav class="nav-links">
+          <div v-for="(link, i) in links" :key="i" class="link-container">
+            <div 
+              class="link-wrapper"
+              :style="{ 
+                transitionDelay: `${0.1 * i}s`
+              }"
+            >
+              <a 
+                :href="link.href" 
+                @click="handleLinkClick"
+                class="nav-link"
+              >
+                {{ link.title.toUpperCase() }}
+              </a>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="nav-footer">
+          <div v-for="(link, i) in socialLinks" :key="i" class="social-link-wrapper">
             <a 
-              :href="link.href" 
-              @click="handleLinkClick"
-              class="nav-link"
+              :href="link.href"
+              class="social-link"
+              :style="{ 
+                transitionDelay: `${0.3 + (0.1 * i)}s`
+              }"
             >
               {{ link.title.toUpperCase() }}
             </a>
           </div>
-        </div>
-      </nav>
-      
-      <div class="nav-footer">
-        <div v-for="(link, i) in socialLinks" :key="i" class="social-link-wrapper">
-          <a 
-            :href="link.href"
-            class="social-link"
-            :style="{ 
-              transitionDelay: `${0.3 + (0.1 * i)}s`
-            }"
-          >
-            {{ link.title.toUpperCase() }}
-          </a>
         </div>
       </div>
     </div>
@@ -273,5 +280,22 @@ const handleMouseLeave = () => {
   .nav-links .nav-link {
     font-size: 2rem;
   }
+}
+
+.navigation-logo {
+  position: fixed;
+  top: 24px;
+  left: 32px;
+  z-index: 100;
+}
+.logo-img {
+  height: 60px;
+  max-width: 180px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+.logo-img:hover {
+  transform: scale(1.07) rotate(-2deg);
 }
 </style> 
