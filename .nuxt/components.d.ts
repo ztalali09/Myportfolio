@@ -20,7 +20,9 @@ interface _GlobalComponents {
     'HeroSection': typeof import("../components/HeroSection.vue")['default']
     'LoadingScreen': typeof import("../components/LoadingScreen.vue")['default']
     'MagneticButton': typeof import("../components/MagneticButton.vue")['default']
+    'MarqueeTextSection': typeof import("../components/MarqueeTextSection.vue")['default']
     'Navigation': typeof import("../components/Navigation.vue")['default']
+    'ParallaxTextSection': typeof import("../components/ParallaxTextSection.vue")['default']
     'PortfolioSection': typeof import("../components/PortfolioSection.vue")['default']
     'ProjectsSection': typeof import("../components/ProjectsSection.vue")['default']
     'StyleSection': typeof import("../components/StyleSection.vue")['default']
@@ -123,7 +125,9 @@ interface _GlobalComponents {
     'LazyHeroSection': LazyComponent<typeof import("../components/HeroSection.vue")['default']>
     'LazyLoadingScreen': LazyComponent<typeof import("../components/LoadingScreen.vue")['default']>
     'LazyMagneticButton': LazyComponent<typeof import("../components/MagneticButton.vue")['default']>
+    'LazyMarqueeTextSection': LazyComponent<typeof import("../components/MarqueeTextSection.vue")['default']>
     'LazyNavigation': LazyComponent<typeof import("../components/Navigation.vue")['default']>
+    'LazyParallaxTextSection': LazyComponent<typeof import("../components/ParallaxTextSection.vue")['default']>
     'LazyPortfolioSection': LazyComponent<typeof import("../components/PortfolioSection.vue")['default']>
     'LazyProjectsSection': LazyComponent<typeof import("../components/ProjectsSection.vue")['default']>
     'LazyStyleSection': LazyComponent<typeof import("../components/StyleSection.vue")['default']>
@@ -232,7 +236,9 @@ export const Footer: typeof import("../components/Footer.vue")['default']
 export const HeroSection: typeof import("../components/HeroSection.vue")['default']
 export const LoadingScreen: typeof import("../components/LoadingScreen.vue")['default']
 export const MagneticButton: typeof import("../components/MagneticButton.vue")['default']
+export const MarqueeTextSection: typeof import("../components/MarqueeTextSection.vue")['default']
 export const Navigation: typeof import("../components/Navigation.vue")['default']
+export const ParallaxTextSection: typeof import("../components/ParallaxTextSection.vue")['default']
 export const PortfolioSection: typeof import("../components/PortfolioSection.vue")['default']
 export const ProjectsSection: typeof import("../components/ProjectsSection.vue")['default']
 export const StyleSection: typeof import("../components/StyleSection.vue")['default']
@@ -335,7 +341,9 @@ export const LazyFooter: LazyComponent<typeof import("../components/Footer.vue")
 export const LazyHeroSection: LazyComponent<typeof import("../components/HeroSection.vue")['default']>
 export const LazyLoadingScreen: LazyComponent<typeof import("../components/LoadingScreen.vue")['default']>
 export const LazyMagneticButton: LazyComponent<typeof import("../components/MagneticButton.vue")['default']>
+export const LazyMarqueeTextSection: LazyComponent<typeof import("../components/MarqueeTextSection.vue")['default']>
 export const LazyNavigation: LazyComponent<typeof import("../components/Navigation.vue")['default']>
+export const LazyParallaxTextSection: LazyComponent<typeof import("../components/ParallaxTextSection.vue")['default']>
 export const LazyPortfolioSection: LazyComponent<typeof import("../components/PortfolioSection.vue")['default']>
 export const LazyProjectsSection: LazyComponent<typeof import("../components/ProjectsSection.vue")['default']>
 export const LazyStyleSection: LazyComponent<typeof import("../components/StyleSection.vue")['default']>

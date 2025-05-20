@@ -124,6 +124,10 @@ const images = [
   { 
     src: '/images/5.png', 
     alt: 'Team discussion'
+  },
+  {
+    src: '/logo-talali.png',
+    alt: 'Zakaria Talali Logo'
   }
 ]
 
