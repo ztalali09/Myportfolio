@@ -8,6 +8,7 @@
     <ProjectsSection id="services" />
     <ClientsSection id="expertise" />
     <StyleSection />
+    <Footer />
   </div>
 </template>
 
@@ -17,6 +18,7 @@ import ApproachSection from '~/components/ApproachSection.vue'
 import ProjectsSection from '~/components/ExpertiseSection.vue'
 import ClientsSection from '~/components/ClientsSection.vue'
 import StyleSection from '~/components/StyleSection.vue'
+import Footer from '~/components/Footer.vue'
 </script>
 
 <style scoped>

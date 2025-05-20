@@ -130,12 +130,14 @@
         </div>
       </div>
     </section>
+    <Footer />
   </div>
 </template>
 
 <script setup>
 import { ref } from 'vue'
 import Navigation from '~/components/Navigation.vue'
+import Footer from '~/components/Footer.vue'
 
 const isMenuOpen = ref(false)
 
