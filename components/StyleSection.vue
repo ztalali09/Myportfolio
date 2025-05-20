@@ -1,5 +1,5 @@
 <template>
-  <section class="style-section relative w-full min-h-screen overflow-hidden bg-[#0A0A0A] rounded-t-[2.5rem] -mt-8">
+  <section id="nos-services" class="style-section relative w-full min-h-screen overflow-hidden bg-[#0A0A0A] rounded-t-[2.5rem] -mt-8">
     <!-- Content Container -->
     <div class="relative z-20 container mx-auto px-4 py-12">
       <!-- Section Number and Title -->

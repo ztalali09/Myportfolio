@@ -1,5 +1,9 @@
 <template>
-  <section class="hero-section relative w-full min-h-screen overflow-hidden">
+  <section 
+    class="hero-section relative w-full min-h-screen overflow-hidden"
+    @mouseenter="handleHeroEnter"
+    @mouseleave="handleHeroLeave"
+  >
     <!-- Interactive Background with Three.js -->
     <div class="hero-section__background absolute inset-0 z-0">
       <canvas 
@@ -39,8 +43,8 @@
 
         <!-- Explore Button -->
         <div 
-          v-if="!isScrollUnlocked && showFloatingButton"
-          class="fixed cursor-pointer"
+          v-if="!isScrollUnlocked && showFloatingButton && isMouseInHero"
+          class="fixed cursor-none"
           :style="{
             left: mousePosition.x + 'px',
             top: mousePosition.y + 'px',
@@ -52,13 +56,13 @@
         >
           <button 
             @click="scrollToNextSection" 
-            class="px-8 py-4 bg-[#00FFB2]/10 backdrop-blur-sm rounded-full text-[#00FFB2] text-xl hover:bg-[#00FFB2]/20 transition-all duration-300 transform hover:scale-105 animate-pulse"
+            class="px-8 py-4 bg-[#00FFB2]/10 backdrop-blur-sm rounded-full text-[#00FFB2] text-xl hover:bg-[#00FFB2]/20 transition-all duration-300 transform hover:scale-105 animate-pulse cursor-none"
           >
             Discover
           </button>
         </div>
 
-        <!-- Static Button (shown after scroll is unlocked) -->
+        <!-- Static Button (shown after scroll is unlocked or mouse outside hero) -->
         <div v-else class="mt-12">
           <button 
             @click="scrollToNextSection"
@@ -117,9 +121,21 @@ const showFloatingButton = ref(true);
 // Add these new refs and methods
 const isMenuOpen = ref(false);
 
-// Update mouse position
+// Add new ref for tracking mouse in hero section
+const isMouseInHero = ref(false);
+
+// Add new methods for hero section mouse events
+const handleHeroEnter = () => {
+  isMouseInHero.value = true;
+};
+
+const handleHeroLeave = () => {
+  isMouseInHero.value = false;
+};
+
+// Update mouse position tracking
 const updateMousePosition = (event) => {
-  if (!isScrollUnlocked.value && !isOverMenu.value && showFloatingButton.value) {
+  if (!isScrollUnlocked.value && !isOverMenu.value && showFloatingButton.value && isMouseInHero.value) {
     mousePosition.value = {
       x: event.clientX,
       y: event.clientY
@@ -311,9 +327,11 @@ const closeMenu = () => {
 
 // Lifecycle hooks
 onMounted(() => {
-  // Lock scroll on mount
-  document.body.style.overflow = 'hidden';
-  document.body.style.height = '100vh';
+  // Set initial position to center of screen
+  mousePosition.value = {
+    x: window.innerWidth / 2,
+    y: window.innerHeight / 2
+  };
   
   // Add mouse move listener
   window.addEventListener('mousemove', updateMousePosition);
@@ -326,10 +344,6 @@ onMounted(() => {
 onUnmounted(() => {
   // Remove mouse move listener
   window.removeEventListener('mousemove', updateMousePosition);
-  
-  // Unlock scroll on unmount
-  document.body.style.overflow = 'auto';
-  document.body.style.height = 'auto';
   
   if (animationFrameId) {
     cancelAnimationFrame(animationFrameId);

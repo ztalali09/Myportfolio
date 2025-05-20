@@ -54,19 +54,19 @@ const emit = defineEmits(['close']);
 const links = [
   {
     title: "Home",
-    href: "#home"
+    href: "/"
   },
   {
     title: "Our Approach",
-    href: "#approaches"
-  },
-  {
-    title: "Services",
-    href: "#services"
+    href: "#approach"
   },
   {
     title: "Expertise",
-    href: "#expertise"
+    href: "#services"
+  },
+  {
+    title: "Services",
+    href: ".style-section"
   }
 ];
 
@@ -89,7 +89,23 @@ const socialLinks = [
   }
 ];
 
-const handleLinkClick = () => {
+const handleLinkClick = (event) => {
+  event.preventDefault();
+  const href = event.currentTarget.getAttribute('href');
+  
+  if (href === '/') {
+    // Redirection vers la page d'accueil
+    window.location.href = '/';
+  } else {
+    const element = document.querySelector(href);
+    if (element) {
+      element.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  }
+  
   emit('close');
 };
 

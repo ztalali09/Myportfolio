@@ -1,0 +1,1 @@
+export { default } from "file:///home/ztalali/Vid%C3%A9os/portfolio1/node_modules/.pnpm/@nuxt+vite-builder@3.16.2_eslint@9.24.0_jiti@2.4.2__lightningcss@1.29.2_magicast@0.3.5__9390aa6881efca3f8071624e32bd3c67/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"

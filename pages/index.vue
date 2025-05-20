@@ -1,12 +1,12 @@
 <template>
   <div class="home-page">
     <!-- Hero Section -->
-    <HeroSection />
+    <HeroSection id="home" />
     
     <!-- Approach Section -->
-    <ApproachSection />
-    <ProjectsSection />
-    <ClientsSection />
+    <ApproachSection id="approach" />
+    <ProjectsSection id="services" />
+    <ClientsSection id="expertise" />
     <StyleSection />
   </div>
 </template>
