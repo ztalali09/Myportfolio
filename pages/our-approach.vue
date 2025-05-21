@@ -184,6 +184,42 @@
       </div>
     </section>
 
+    <!-- Clients Section -->
+    <section class="clients-section relative w-full py-24 bg-[#0A0A0A] -mt-8 rounded-t-[2.5rem]">
+      <div class="container mx-auto px-4">
+        <!-- Section Header -->
+        <div class="section-header max-w-7xl mx-auto mb-16">
+          <div class="border-section">
+            <h3 class="text-base md:text-lg font-light text-[#00FFB2] tracking-wider">
+              03/ <span class="ml-2">Nos clients</span>
+            </h3>
+            <div class="border-bottom mt-4"></div>
+          </div>
+        </div>
+
+        <!-- Logo Carousels -->
+        <div class="carousels-wrapper">
+          <!-- First Carousel -->
+          <div class="carousel-container">
+            <div class="carousel-track" :style="carouselStyle">
+              <div v-for="(logo, index) in [...logos, ...logos, ...logos, ...logos, ...logos]" :key="index" class="logo-item">
+                <img :src="logo.src" :alt="logo.alt" class="logo-image" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Second Carousel (reverse direction) -->
+          <div class="carousel-container second-carousel">
+            <div class="carousel-track" :style="secondCarouselStyle">
+              <div v-for="(logo, index) in [...logos, ...logos, ...logos, ...logos, ...logos]" :key="index" class="logo-item">
+                <img :src="logo.src" :alt="logo.alt" class="logo-image" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Footer -->
     <Footer />
   </div>
@@ -215,6 +251,30 @@ let windowHalfY = 0
 // Mask effect variables
 const maskSize = ref(40)
 const isMaskHovered = ref(false)
+
+// Clients section variables
+const logos = [
+  { src: '/images/clients/logo1.png', alt: 'Client 1' },
+  { src: '/images/clients/logo2.png', alt: 'Client 2' },
+  { src: '/images/clients/logo3.png', alt: 'Client 3' },
+  { src: '/images/clients/logo4.png', alt: 'Client 4' },
+  { src: '/images/clients/logo5.png', alt: 'Client 5' },
+  { src: '/images/clients/logo6.png', alt: 'Client 6' },
+  { src: '/images/clients/logo7.png', alt: 'Client 7' },
+  { src: '/images/clients/logo8.png', alt: 'Client 8' },
+  { src: '/images/clients/logo9.png', alt: 'Client 9' },
+  { src: '/images/clients/logo10.png', alt: 'Client 10' },
+  { src: '/images/clients/logo11.png', alt: 'Client 11' },
+  { src: '/images/clients/logo12.png', alt: 'Client 12' },
+  { src: '/images/clients/logo13.png', alt: 'Client 13' },
+  { src: '/images/clients/logo14.png', alt: 'Client 14' },
+  { src: '/images/clients/logo15.png', alt: 'Client 15' }
+]
+
+const scrollPosition = ref(0)
+const secondScrollPosition = ref(-3000)
+const carouselStyle = ref({ transform: 'translateX(0px)' })
+const secondCarouselStyle = ref({ transform: 'translateX(-3000px)' })
 
 const initThreeJS = () => {
   // Update window dimensions
@@ -338,6 +398,35 @@ const handleMaskHover = (isHovered) => {
   requestAnimationFrame(animate)
 }
 
+const scrollCarousel = () => {
+  // First carousel moves left
+  scrollPosition.value -= 1
+  carouselStyle.value = {
+    transform: `translateX(${scrollPosition.value}px)`
+  }
+  
+  // Second carousel moves right
+  secondScrollPosition.value += 1
+  secondCarouselStyle.value = {
+    transform: `translateX(${secondScrollPosition.value}px)`
+  }
+  
+  // Reset positions when we've scrolled through one set of logos
+  const logoWidth = 200
+  const gapWidth = 2 * 16 // 2rem gap
+  const totalWidth = (logoWidth + gapWidth) * logos.length
+  
+  if (Math.abs(scrollPosition.value) >= totalWidth) {
+    scrollPosition.value = 0
+  }
+  
+  if (secondScrollPosition.value >= 0) {
+    secondScrollPosition.value = -totalWidth
+  }
+}
+
+let carouselAnimationFrame
+
 onMounted(() => {
   // Initialize Three.js only on client-side
   if (process.client) {
@@ -345,6 +434,13 @@ onMounted(() => {
     animate()
     window.addEventListener('resize', handleResize)
   }
+
+  // Start carousel animation
+  const animateCarousel = () => {
+    scrollCarousel()
+    carouselAnimationFrame = requestAnimationFrame(animateCarousel)
+  }
+  carouselAnimationFrame = requestAnimationFrame(animateCarousel)
 })
 
 onUnmounted(() => {
@@ -363,6 +459,10 @@ onUnmounted(() => {
       particles.geometry.dispose()
       particles.material.dispose()
     }
+  }
+  
+  if (carouselAnimationFrame) {
+    cancelAnimationFrame(carouselAnimationFrame)
   }
 })
 </script>
@@ -526,5 +626,88 @@ onUnmounted(() => {
 .masked-text p {
   margin: 0;
   padding: 0;
+}
+
+/* Clients Section Styles */
+.clients-section {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.border-bottom {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 178, 0.2), transparent);
+}
+
+.carousels-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 4rem;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+.carousel-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.second-carousel {
+  margin-top: 0;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem 0;
+  width: max-content;
+  will-change: transform;
+}
+
+.logo-item {
+  flex: 0 0 200px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  border: 1px solid rgba(0, 255, 178, 0.1);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.logo-item:hover {
+  background: rgba(0, 255, 178, 0.05);
+  border-color: rgba(0, 255, 178, 0.2);
+  transform: translateY(-5px);
+}
+
+.logo-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: grayscale(100%) brightness(1.2);
+  transition: filter 0.3s ease;
+}
+
+.logo-item:hover .logo-image {
+  filter: grayscale(0%) brightness(1);
+}
+
+@media (max-width: 640px) {
+  .logo-item {
+    flex: 0 0 150px;
+    height: 75px;
+  }
+  
+  .clients-section {
+    border-radius: 1.5rem 1.5rem 0 0;
+  }
 }
 </style> 
