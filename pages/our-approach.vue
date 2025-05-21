@@ -71,35 +71,22 @@
     <!-- Transition Paragraph Section -->
     <section class="transition-section relative w-full py-24 bg-black">
       <div class="container mx-auto px-4">
-        <div class="max-w-4xl mx-auto text-center relative">
-          <!-- Masked Text -->
-          <div 
-            class="masked-text"
-            :style="{
-              WebkitMaskPosition: `${mousePosition.x - (maskSize/2)}px ${mousePosition.y - (maskSize/2)}px`,
-              WebkitMaskSize: `${maskSize}px`,
-            }"
-          >
-            <p 
-              class="text-[#00FFB2]/80 text-xl md:text-2xl leading-relaxed"
-              @mouseenter="handleMaskHover(true)"
-              @mouseleave="handleMaskHover(false)"
-            >
-              At the heart of our approach lies a deep commitment to innovation and excellence. We believe that every digital solution should not only meet but exceed expectations, creating experiences that resonate with users and drive meaningful results for our clients.
-            </p>
-          </div>
-
-          <!-- Base Text -->
-          <div class="base-text">
-            <p class="text-white/30 text-xl md:text-2xl leading-relaxed">
-              At the heart of our approach lies a deep commitment to innovation and excellence. We believe that every digital solution should not only meet but exceed expectations, creating experiences that resonate with users and drive meaningful results for our clients.
+        <div class="max-w-4xl mx-auto">
+          <div class="text-wrapper">
+            <p class="text-2xl md:text-3xl text-[#00FFB2] leading-relaxed">
+              <span v-for="(word, wordIndex) in transitionText.split(' ')" :key="wordIndex" class="word">
+                <span 
+                  v-for="(letter, letterIndex) in word" 
+                  :key="letterIndex"
+                  class="letter"
+                  :ref="el => { if (el) letterRefs.push(el) }"
+                >{{ letter }}</span>
+                <span class="space">&nbsp;</span>
+              </span>
             </p>
           </div>
         </div>
       </div>
-      <!-- Decorative Elements -->
-      <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#00FFB2]/20 to-transparent"></div>
-      <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#00FFB2]/20 to-transparent"></div>
     </section>
 
     <!-- New Card Section -->
@@ -226,14 +213,17 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, onMounted, onUnmounted, watch } from 'vue'
 import * as THREE from 'three'
 import Navigation from '~/components/Navigation.vue'
 import Footer from '~/components/Footer.vue'
 import AnimatedText from '~/components/AnimatedText.vue'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 // Refs for mouse position and hero state
-const mousePosition = ref({ x: 0, y: 0 })
+const mouseX = ref(0)
+const mouseY = ref(0)
 const isMouseInHero = ref(false)
 const canvas = ref(null)
 const isMenuOpen = ref(false)
@@ -241,16 +231,10 @@ const isMenuOpen = ref(false)
 // Three.js setup
 let scene, camera, renderer, particles
 let animationFrameId
-let mouseX = 0
-let mouseY = 0
 let targetX = 0
 let targetY = 0
 let windowHalfX = 0
 let windowHalfY = 0
-
-// Mask effect variables
-const maskSize = ref(40)
-const isMaskHovered = ref(false)
 
 // Clients section variables
 const logos = [
@@ -275,6 +259,10 @@ const scrollPosition = ref(0)
 const secondScrollPosition = ref(-3000)
 const carouselStyle = ref({ transform: 'translateX(0px)' })
 const secondCarouselStyle = ref({ transform: 'translateX(-3000px)' })
+
+// Transition text animation
+const transitionText = "We are committed to pushing the boundaries of digital innovation, crafting solutions that not only meet but exceed expectations. Our approach combines technical excellence with creative vision to deliver exceptional digital experiences."
+const letterRefs = ref([])
 
 const initThreeJS = () => {
   // Update window dimensions
@@ -319,16 +307,16 @@ const initThreeJS = () => {
 }
 
 const onDocumentMouseMove = (event) => {
-  mouseX = (event.clientX - windowHalfX)
-  mouseY = (event.clientY - windowHalfY)
+  mouseX.value = (event.clientX - windowHalfX)
+  mouseY.value = (event.clientY - windowHalfY)
 }
 
 const animate = () => {
   if (!particles) return
 
   // Smooth mouse movement
-  targetX = mouseX * 0.001
-  targetY = mouseY * 0.001
+  targetX = mouseX.value * 0.001
+  targetY = mouseY.value * 0.001
 
   // Constant rotation - Augmenté la vitesse de base
   const constantRotation = 0.002 // Augmenté de 0.0005 à 0.002
@@ -373,31 +361,6 @@ const closeMenu = () => {
   isMenuOpen.value = false
 }
 
-// Update mask size based on hover state with smooth transition
-const handleMaskHover = (isHovered) => {
-  isMaskHovered.value = isHovered
-  const targetSize = isHovered ? 400 : 40
-  const duration = 500 // 500ms transition
-  const startSize = maskSize.value
-  const startTime = performance.now()
-
-  const animate = (currentTime) => {
-    const elapsed = currentTime - startTime
-    const progress = Math.min(elapsed / duration, 1)
-    
-    // Easing function for smooth animation
-    const easeProgress = 1 - Math.pow(1 - progress, 3) // Cubic ease-out
-    
-    maskSize.value = startSize + (targetSize - startSize) * easeProgress
-
-    if (progress < 1) {
-      requestAnimationFrame(animate)
-    }
-  }
-
-  requestAnimationFrame(animate)
-}
-
 const scrollCarousel = () => {
   // First carousel moves left
   scrollPosition.value -= 1
@@ -433,6 +396,22 @@ onMounted(() => {
     initThreeJS()
     animate()
     window.addEventListener('resize', handleResize)
+    
+    // Initialize GSAP animations
+    gsap.registerPlugin(ScrollTrigger)
+    
+    // Create letter animation
+    gsap.to(letterRefs.value, {
+      scrollTrigger: {
+        trigger: '.transition-section',
+        start: 'top center',
+        end: 'bottom center',
+        scrub: true,
+      },
+      opacity: 1,
+      ease: 'none',
+      stagger: 0.02
+    })
   }
 
   // Start carousel animation
@@ -605,27 +584,25 @@ onUnmounted(() => {
   pointer-events: none;
 }
 
-.masked-text {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-image: radial-gradient(circle, black 0%, transparent 100%);
-  mask-image: radial-gradient(circle, black 0%, transparent 100%);
-  transition: -webkit-mask-size 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.base-text {
+.text-wrapper {
   position: relative;
-  z-index: 1;
 }
 
-.masked-text p {
-  margin: 0;
-  padding: 0;
+.word {
+  display: inline-block;
+  margin-right: 0.25em;
+}
+
+.letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.space {
+  display: inline-block;
+  width: 0.25em;
 }
 
 /* Clients Section Styles */
