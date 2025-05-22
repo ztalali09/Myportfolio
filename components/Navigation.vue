@@ -65,15 +65,11 @@ const links = [
   },
   {
     title: "Our Approach",
-    href: "#approach"
+    href: "/our-approach"
   },
   {
-    title: "Expertise",
-    href: "#expertise"
-  },
-  {
-    title: "Services",
-    href: "#services"
+    title: "Our Expertise",
+    href: "/our-expertise"
   },
   {
     title: "Contact",
@@ -104,21 +100,8 @@ const handleLinkClick = (event) => {
   event.preventDefault();
   const href = event.currentTarget.getAttribute('href');
   
-  if (href === '/') {
-    // Redirection vers la page d'accueil
-    window.location.href = '/';
-  } else if (href === '/contact') {
-    // Redirection vers la page de contact
-    window.location.href = '/contact';
-  } else {
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-      });
-    }
-  }
+  // Redirection vers la page appropriée
+  window.location.href = href;
   
   emit('close');
 };
