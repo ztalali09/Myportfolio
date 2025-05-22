@@ -77,21 +77,15 @@
     <!-- Menu Button -->
     <div 
       class="fixed top-4 sm:top-6 md:top-8 right-4 sm:right-6 md:right-8 z-30 flex items-center"
-      @mouseenter="handleMenuHover(true)"
-      @mouseleave="handleMenuHover(false)"
     >
       <NuxtLink 
         to="/contact"
         class="hidden sm:block px-6 md:px-8 py-2 md:py-3 rounded-full border-2 border-[#00FFB2]/90 text-[#00FFB2]/90 hover:bg-[#00FFB2] hover:text-black transition-all duration-300 mr-4 backdrop-blur-sm bg-black/20"
-        @mouseenter="handleMenuHover(true)"
-        @mouseleave="handleMenuHover(false)"
       >
         Get In Touch
       </NuxtLink>
       <button 
         class="w-10 h-10 sm:w-12 sm:h-12 rounded-full border-2 border-[#00FFB2]/90 flex items-center justify-center text-[#00FFB2]/90 hover:bg-[#00FFB2] hover:text-black transition-all duration-300 backdrop-blur-sm bg-black/20"
-        @mouseenter="handleMenuHover(true)"
-        @mouseleave="handleMenuHover(false)"
         @click="toggleMenu"
       >
         <span class="sr-only">Menu</span>
@@ -113,17 +107,26 @@ import Navigation from './Navigation.vue';
 const canvas = ref(null);
 const { $loading } = useNuxtApp();
 
+// Menu state
+const isMenuOpen = ref(false);
+
 // Mouse position tracking
 const mousePosition = ref({ x: 0, y: 0 });
 const isScrollUnlocked = ref(false);
 const isOverMenu = ref(false);
 const showFloatingButton = ref(true);
 
-// Add these new refs and methods
-const isMenuOpen = ref(false);
-
 // Add new ref for tracking mouse in hero section
 const isMouseInHero = ref(false);
+
+// Menu functions
+const toggleMenu = () => {
+  isMenuOpen.value = !isMenuOpen.value;
+};
+
+const closeMenu = () => {
+  isMenuOpen.value = false;
+};
 
 // Add new methods for hero section mouse events
 const handleHeroEnter = () => {
@@ -309,21 +312,6 @@ const onMouseMove = (event) => {
 const onMouseLeave = () => {
   if (!uniforms) return;
   uniforms.u_mouseIntensity.value = 0.0;
-};
-
-// Toggle menu
-const toggleMenu = () => {
-  isMenuOpen.value = !isMenuOpen.value;
-  if (isMenuOpen.value) {
-    document.body.style.overflow = 'hidden';
-  } else {
-    document.body.style.overflow = 'auto';
-  }
-};
-
-const closeMenu = () => {
-  isMenuOpen.value = false;
-  document.body.style.overflow = 'auto';
 };
 
 // Lifecycle hooks

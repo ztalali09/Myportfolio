@@ -7,6 +7,15 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
 
+  app: {
+    head: {
+      link: [
+        { rel: 'icon', type: 'image/jpeg', href: '/images/favicon-talali.jpg' },
+        { rel: 'apple-touch-icon', href: '/images/favicon-talali.jpg' }
+      ]
+    }
+  },
+
   modules: [
     '@nuxt/eslint',
     '@nuxt/fonts',

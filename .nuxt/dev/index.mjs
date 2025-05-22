@@ -1292,7 +1292,7 @@ const _Z3CkQEWogeuimoIsqaRhan3ZgqOQTjIg2ECJt5ERlY = (function(nitro) {
 
 const rootDir = "/home/ztalali/Vidéos/Myportfolio";
 
-const appHead = {"meta":[{"name":"viewport","content":"width=device-width, initial-scale=1"},{"charset":"utf-8"}],"link":[],"style":[],"script":[],"noscript":[]};
+const appHead = {"meta":[{"name":"viewport","content":"width=device-width, initial-scale=1"},{"charset":"utf-8"}],"link":[{"rel":"icon","type":"image/jpeg","href":"/images/favicon-talali.jpg"},{"rel":"apple-touch-icon","href":"/images/favicon-talali.jpg"}],"style":[],"script":[],"noscript":[]};
 
 const appRootTag = "div";
 

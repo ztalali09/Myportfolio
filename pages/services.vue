@@ -84,7 +84,7 @@
 
           <!-- Services Grid -->
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Développement Web -->
+            <!-- Web Development -->
             <div class="service-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
               <div class="relative z-10">
                 <!-- Icon -->
@@ -117,10 +117,10 @@
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
                   Learn More
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
@@ -140,37 +140,37 @@
                 <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">E-commerce</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Développement de boutiques en ligne performantes et sécurisées pour votre business.
+                  Development of high-performance and secure online stores for your business.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Paiement Sécurisé
+                    Secure Payment
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Gestion des Stocks
+                    Stock Management
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Multi-paiements
+                    Multiple Payment Methods
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
               </div>
             </div>
 
-            <!-- Sites Vitrines -->
+            <!-- Showcase Websites -->
             <div class="service-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
               <div class="relative z-10">
                 <!-- Icon -->
@@ -180,40 +180,40 @@
                   </svg>
                 </div>
                 <!-- Title -->
-                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Sites Vitrines</h4>
+                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Showcase Websites</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Présentation professionnelle de votre activité avec un design moderne et impactant.
+                  Professional presentation of your business with modern and impactful design.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Design Sur Mesure
+                    Custom Design
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Animations Modernes
+                    Modern Animations
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Formulaire de Contact
+                    Contact Form
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
               </div>
             </div>
 
-            <!-- Applications Web -->
+            <!-- Web Applications -->
             <div class="service-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
               <div class="relative z-10">
                 <!-- Icon -->
@@ -223,40 +223,40 @@
                   </svg>
                 </div>
                 <!-- Title -->
-                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Applications Web</h4>
+                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Web Applications</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Création d'applications web progressives (PWA) pour une expérience mobile optimale.
+                  Creation of progressive web applications (PWA) for an optimal mobile experience.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Installation Mobile
+                    Mobile Installation
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Mode Hors-ligne
+                    Offline Mode
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Notifications Push
+                    Push Notifications
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
               </div>
             </div>
 
-            <!-- Refonte de Site -->
+            <!-- Website Redesign -->
             <div class="service-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
               <div class="relative z-10">
                 <!-- Icon -->
@@ -266,33 +266,33 @@
                   </svg>
                 </div>
                 <!-- Title -->
-                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Refonte de Site</h4>
+                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Website Redesign</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Modernisation complète de votre site web pour améliorer ses performances et son design.
+                  Complete modernization of your website to improve its performance and design.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Audit Complet
+                    Complete Audit
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Design Moderne
+                    Modern Design
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Optimisation SEO
+                    SEO Optimization
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
@@ -312,30 +312,30 @@
                 <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Maintenance & Support</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Services continus de maintenance et support technique pour votre site web.
+                  Continuous maintenance and technical support services for your website.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Mises à jour régulières
+                    Regular Updates
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Support 24/7
+                    24/7 Support
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Sauvegardes automatiques
+                    Automatic Backups
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>

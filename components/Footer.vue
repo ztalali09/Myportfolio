@@ -2,9 +2,40 @@
   <footer class="footer-reveal">
     <div class="footer-content">
       <div class="footer-main w-full max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row md:items-start md:justify-between gap-8">
-        <!-- Colonne 1 : Branding + Socials -->
-        <div class="flex-1 min-w-[180px] mb-4 md:mb-0 flex flex-col items-start">
-          <div class="text-2xl font-bold text-[#4efeaf] mb-2">Zakaria T.</div>
+        <!-- Colonne 1 : Quick Links -->
+        <nav class="flex-1 min-w-[180px] flex flex-col gap-2">
+          <h3 class="text-lg font-bold text-[#4efeaf] mb-2">Quick Links</h3>
+          <div class="flex flex-col gap-2 text-white/80 text-base font-medium">
+            <NuxtLink to="/" class="footer-link">Home</NuxtLink>
+            <NuxtLink to="/our-approach" class="footer-link">Our Approach</NuxtLink>
+            <NuxtLink to="/services" class="footer-link">Services</NuxtLink>
+            <NuxtLink to="/our-expertise" class="footer-link">Our Expertise</NuxtLink>
+            <NuxtLink to="/contact" class="footer-link">Contact</NuxtLink>
+          </div>
+        </nav>
+
+        <!-- Colonne 2 : Contact & Infos -->
+        <div class="flex-1 min-w-[220px] flex flex-col gap-2">
+          <h3 class="text-lg font-bold text-[#4efeaf] mb-2">Contact & Infos</h3>
+          <div class="flex flex-col gap-2 text-white/80 text-base">
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4efeaf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Belfort, France</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4efeaf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>{{ time }} (Paris)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4efeaf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <a href="mailto:zakaria@ztalali.com" class="hover:text-[#4efeaf] transition-colors">zakaria@ztalali.com</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonne 3 : Branding + Socials -->
+        <div class="flex-1 min-w-[180px] flex flex-col items-start">
+          <h3 class="text-lg font-bold text-[#4efeaf] mb-2">Zakaria T.</h3>
           <div class="text-white/60 text-base mb-4">Portfolio</div>
           <div class="flex gap-3 mt-1">
             <MagneticButton>
@@ -37,33 +68,10 @@
             </MagneticButton>
           </div>
         </div>
-        <!-- Colonne 2 : Navigation -->
-        <nav class="flex-1 min-w-[180px] flex flex-col gap-2 text-white/80 text-base font-medium">
-          <NuxtLink to="/" class="footer-link">Accueil</NuxtLink>
-          <NuxtLink to="/about" class="footer-link">À propos</NuxtLink>
-          <NuxtLink to="/projects" class="footer-link">Projets</NuxtLink>
-          <NuxtLink to="/services" class="footer-link">Services</NuxtLink>
-          <NuxtLink to="/contact" class="footer-link">Contact</NuxtLink>
-        </nav>
-        <!-- Colonne 3 : Contact & Infos -->
-        <div class="flex-1 min-w-[220px] flex flex-col gap-2 text-white/80 text-base">
-          <div class="flex items-center gap-2">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4efeaf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span>Belfort, France</span>
-          </div>
-          <div class="flex items-center gap-2">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4efeaf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span>{{ time }} (Paris)</span>
-          </div>
-          <div class="flex items-center gap-2">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4efeaf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            <a href="mailto:zakaria@ztalali.com" class="hover:text-[#4efeaf] transition-colors">zakaria@ztalali.com</a>
-          </div>
-        </div>
       </div>
       <div class="footer-bottom w-full max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-white/50 mt-4 pt-4 border-t border-white/10">
         <div class="flex gap-4 mb-2 md:mb-0">
-          <NuxtLink to="/legal" class="hover:text-[#4efeaf] transition-colors">Mentions légales</NuxtLink>
+          <NuxtLink to="/legal" class="hover:text-[#4efeaf] transition-colors">Legal Notice</NuxtLink>
         </div>
         <span>© {{ new Date().getFullYear() }} Zakaria T. — All rights reserved.</span>
       </div>
