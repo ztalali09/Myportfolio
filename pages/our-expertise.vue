@@ -451,6 +451,7 @@ const initThreeJS = () => {
   particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3))
   const particlesMaterial = new THREE.PointsMaterial({
     size: 0.006,
+    color: '#00FFB2',
     transparent: true,
     opacity: 0.8
   })
@@ -496,14 +497,17 @@ const animate = () => {
   animationFrameId = requestAnimationFrame(animate)
   
   if (particles) {
-    particles.rotation.x += 0.0005
-    particles.rotation.y += 0.0005
+    particles.rotation.x += 0.002
+    particles.rotation.y += 0.002
     
     targetX = mouseX.value * 0.001
     targetY = mouseY.value * 0.001
     
-    particles.rotation.x += 0.05 * (targetY - particles.rotation.x)
-    particles.rotation.y += 0.05 * (targetX - particles.rotation.y)
+    particles.rotation.x += 0.08 * (targetY - particles.rotation.x)
+    particles.rotation.y += 0.08 * (targetX - particles.rotation.y)
+
+    const time = Date.now() * 0.0002
+    particles.position.y = Math.sin(time) * 0.1
   }
   
   renderer.render(scene, camera)
