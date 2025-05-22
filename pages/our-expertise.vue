@@ -78,7 +78,45 @@
       </div>
     </section>
 
-    <!-- 2. Mastered Technologies Section -->
+    <!-- 2. Academic Background Section -->
+    <section class="education-section relative w-full py-24 bg-[#0A0A0A]">
+      <div class="container mx-auto px-4">
+        <div class="max-w-7xl mx-auto">
+          <!-- Section Header -->
+          <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Academic Background</h2>
+            <p class="text-[#00FFB2]/80 text-xl">My educational journey and achievements</p>
+          </div>
+
+          <!-- Timeline -->
+          <div class="relative">
+            <!-- Timeline Line -->
+            <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-[#00FFB2]/20"></div>
+
+            <!-- Timeline Items -->
+            <div v-for="(edu, index) in education" :key="index"
+                 class="relative mb-12"
+                 :class="{ 'ml-auto': index % 2 === 0 }">
+              <div class="timeline-item w-1/2 p-6 rounded-2xl bg-black/50 border border-[#00FFB2]/20"
+                   :class="{ 'ml-auto': index % 2 === 0, 'mr-auto': index % 2 !== 0 }">
+                <div class="absolute top-6 w-4 h-4 rounded-full bg-[#00FFB2]"
+                     :class="{ 'left-0 -translate-x-1/2': index % 2 === 0, 'right-0 translate-x-1/2': index % 2 !== 0 }"></div>
+                <span class="text-[#00FFB2] text-sm">{{ edu.period }}</span>
+                <h3 class="text-xl font-semibold text-white mt-2 mb-2">{{ edu.degree }}</h3>
+                <p class="text-white/70 mb-4">{{ edu.institution }}</p>
+                <ul class="list-disc list-inside text-white/70 space-y-2">
+                  <li v-for="(achievement, achievementIndex) in edu.achievements" :key="achievementIndex">
+                    {{ achievement }}
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Mastered Technologies Section -->
     <section class="technologies-section relative w-full py-24 bg-[#0A0A0A]">
       <div class="container mx-auto px-4">
         <div class="max-w-7xl mx-auto">
@@ -89,55 +127,13 @@
           </div>
 
           <!-- Technologies Grid -->
-          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8">
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
             <div v-for="(tech, index) in technologies" :key="index"
                  class="technology-card p-4 rounded-xl bg-black/50 border border-[#00FFB2]/20 hover:border-[#00FFB2]/40 transition-all duration-300">
-              <div class="aspect-square flex items-center justify-center mb-3">
-                <img :src="tech.icon" :alt="tech.name" class="w-8 h-8">
+              <div class="aspect-square flex items-center justify-center mb-3 p-2">
+                <img :src="tech.icon" :alt="tech.name" class="w-10 h-10 object-contain">
               </div>
-              <p class="text-center text-white">{{ tech.name }}</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Projects Section -->
-    <section class="projects-section relative w-full py-24 bg-[#0A0A0A]">
-      <div class="container mx-auto px-4">
-        <div class="max-w-7xl mx-auto">
-          <!-- Section Header -->
-          <div class="text-center mb-16">
-            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Featured Projects</h2>
-            <p class="text-[#00FFB2]/80 text-xl">Showcasing my best work and achievements</p>
-          </div>
-
-          <!-- Projects Grid -->
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div v-for="(project, index) in projects" :key="index"
-                 class="project-card group relative overflow-hidden rounded-2xl bg-black/50 border border-[#00FFB2]/20">
-              <div class="aspect-video overflow-hidden">
-                <img :src="project.image" :alt="project.title" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
-              </div>
-              <div class="p-6">
-                <div class="flex items-center gap-2 mb-3">
-                  <span class="px-3 py-1 rounded-full text-sm bg-[#00FFB2]/10 text-[#00FFB2]">{{ project.category }}</span>
-                </div>
-                <h3 class="text-2xl font-semibold text-white mb-2">{{ project.title }}</h3>
-                <p class="text-white/70 mb-4">{{ project.description }}</p>
-                <div class="flex flex-wrap gap-2 mb-4">
-                  <span v-for="(tech, techIndex) in project.technologies" :key="techIndex"
-                        class="px-2 py-1 rounded text-xs bg-[#00FFB2]/10 text-[#00FFB2]">
-                    {{ tech }}
-                  </span>
-                </div>
-                <a :href="project.demo" class="inline-flex items-center text-[#00FFB2] hover:text-[#00FFB2]/80 transition-colors">
-                  View Project
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2" viewBox="0 0 20 20" fill="currentColor">
-                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
-                  </svg>
-                </a>
-              </div>
+              <p class="text-center text-white text-sm font-medium">{{ tech.name }}</p>
             </div>
           </div>
         </div>
@@ -218,37 +214,41 @@
       </div>
     </section>
 
-    <!-- 6. Academic Background Section -->
-    <section class="education-section relative w-full py-24 bg-[#0A0A0A]">
+    <!-- 6. Projects Section -->
+    <section class="projects-section relative w-full py-24 bg-[#0A0A0A]">
       <div class="container mx-auto px-4">
         <div class="max-w-7xl mx-auto">
           <!-- Section Header -->
           <div class="text-center mb-16">
-            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Academic Background</h2>
-            <p class="text-[#00FFB2]/80 text-xl">My educational journey and achievements</p>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Featured Projects</h2>
+            <p class="text-[#00FFB2]/80 text-xl">Showcasing my best work and achievements</p>
           </div>
 
-          <!-- Timeline -->
-          <div class="relative">
-            <!-- Timeline Line -->
-            <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-[#00FFB2]/20"></div>
-
-            <!-- Timeline Items -->
-            <div v-for="(edu, index) in education" :key="index"
-                 class="relative mb-12"
-                 :class="{ 'ml-auto': index % 2 === 0 }">
-              <div class="timeline-item w-1/2 p-6 rounded-2xl bg-black/50 border border-[#00FFB2]/20"
-                   :class="{ 'ml-auto': index % 2 === 0, 'mr-auto': index % 2 !== 0 }">
-                <div class="absolute top-6 w-4 h-4 rounded-full bg-[#00FFB2]"
-                     :class="{ 'left-0 -translate-x-1/2': index % 2 === 0, 'right-0 translate-x-1/2': index % 2 !== 0 }"></div>
-                <span class="text-[#00FFB2] text-sm">{{ edu.period }}</span>
-                <h3 class="text-xl font-semibold text-white mt-2 mb-2">{{ edu.degree }}</h3>
-                <p class="text-white/70 mb-4">{{ edu.institution }}</p>
-                <ul class="list-disc list-inside text-white/70 space-y-2">
-                  <li v-for="(achievement, achievementIndex) in edu.achievements" :key="achievementIndex">
-                    {{ achievement }}
-                  </li>
-                </ul>
+          <!-- Projects Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div v-for="(project, index) in projects" :key="index"
+                 class="project-card group relative overflow-hidden rounded-2xl bg-black/50 border border-[#00FFB2]/20">
+              <div class="aspect-video overflow-hidden">
+                <img :src="project.image" :alt="project.title" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+              </div>
+              <div class="p-6">
+                <div class="flex items-center gap-2 mb-3">
+                  <span class="px-3 py-1 rounded-full text-sm bg-[#00FFB2]/10 text-[#00FFB2]">{{ project.category }}</span>
+                </div>
+                <h3 class="text-2xl font-semibold text-white mb-2">{{ project.title }}</h3>
+                <p class="text-white/70 mb-4">{{ project.description }}</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                  <span v-for="(tech, techIndex) in project.technologies" :key="techIndex"
+                        class="px-2 py-1 rounded text-xs bg-[#00FFB2]/10 text-[#00FFB2]">
+                    {{ tech }}
+                  </span>
+                </div>
+                <a :href="project.demo" class="inline-flex items-center text-[#00FFB2] hover:text-[#00FFB2]/80 transition-colors">
+                  View Project
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                  </svg>
+                </a>
               </div>
             </div>
           </div>
@@ -451,7 +451,6 @@ const initThreeJS = () => {
   particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3))
   const particlesMaterial = new THREE.PointsMaterial({
     size: 0.006,
-    color: '#00FFB2',
     transparent: true,
     opacity: 0.8
   })
@@ -662,5 +661,64 @@ onUnmounted(() => {
 .fade-in.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Technology Card Styles */
+.technology-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.technology-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 255, 178, 0.1);
+}
+
+.technology-card img {
+  max-width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.technology-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Responsive adjustments for technology grid */
+@media (max-width: 640px) {
+  .technology-card {
+    min-height: 120px;
+  }
+  
+  .technology-card img {
+    width: 2rem;
+    height: 2rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .technology-card {
+    min-height: 130px;
+  }
+  
+  .technology-card img {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .technology-card {
+    min-height: 140px;
+  }
+  
+  .technology-card img {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
 }
 </style> 
