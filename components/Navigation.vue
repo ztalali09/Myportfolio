@@ -68,6 +68,10 @@ const links = [
     href: "/our-approach"
   },
   {
+    title: "Services",
+    href: "/services"
+  },
+  {
     title: "Our Expertise",
     href: "/our-expertise"
   },
