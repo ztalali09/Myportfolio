@@ -78,7 +78,109 @@
       </div>
     </section>
 
-    <!-- 2. Academic Background Section -->
+    <!-- 2. Mastered Technologies Section -->
+    <section class="technologies-section relative w-full py-24 bg-[#0A0A0A]">
+      <div class="container mx-auto px-4">
+        <div class="max-w-7xl mx-auto">
+          <!-- Section Header -->
+          <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Mastered Technologies</h2>
+            <p class="text-[#00FFB2]/80 text-xl">Technologies and tools I'm currently learning and working with</p>
+          </div>
+
+          <!-- Technologies Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+            <div v-for="(tech, index) in technologies" :key="index"
+                 class="technology-card p-4 rounded-xl bg-black/50 border border-[#00FFB2]/20 hover:border-[#00FFB2]/40 transition-all duration-300">
+              <div class="aspect-square flex items-center justify-center mb-3 p-2">
+                <img :src="tech.icon" :alt="tech.name" class="w-10 h-10 object-contain">
+              </div>
+              <p class="text-center text-white text-sm font-medium">{{ tech.name }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Projects Section -->
+    <section class="projects-section relative w-full py-24 bg-[#0A0A0A]">
+      <div class="container mx-auto px-4">
+        <div class="max-w-7xl mx-auto">
+          <!-- Section Header -->
+          <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Featured Projects</h2>
+            <p class="text-[#00FFB2]/80 text-xl">Showcasing my best work and achievements</p>
+          </div>
+
+          <!-- Projects Carousel -->
+          <div class="relative">
+            <!-- Navigation Buttons -->
+            <button 
+              @click="prevProject" 
+              class="absolute left-0 top-1/2 -translate-y-1/2 z-10 w-12 h-12 rounded-full bg-black/50 border border-[#00FFB2]/20 text-[#00FFB2] hover:bg-[#00FFB2] hover:text-black transition-all duration-300 flex items-center justify-center text-2xl font-bold"
+            >
+              &lt;
+            </button>
+            <button 
+              @click="nextProject" 
+              class="absolute right-0 top-1/2 -translate-y-1/2 z-10 w-12 h-12 rounded-full bg-black/50 border border-[#00FFB2]/20 text-[#00FFB2] hover:bg-[#00FFB2] hover:text-black transition-all duration-300 flex items-center justify-center text-2xl font-bold"
+            >
+              &gt;
+            </button>
+
+            <!-- Projects Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-12">
+              <div v-for="(project, index) in visibleProjects" :key="index"
+                   class="project-card group relative overflow-hidden rounded-2xl bg-black/50 border border-[#00FFB2]/20 transition-all duration-500"
+                   :class="{
+                     'scale-110 z-10 shadow-2xl shadow-[#00FFB2]/20': index === 1,
+                     'scale-90 opacity-70': index !== 1
+                   }">
+                <div class="aspect-video overflow-hidden">
+                  <img :src="project.image" :alt="project.title" 
+                       class="w-full h-full object-cover transition-transform duration-500"
+                       :class="{'group-hover:scale-110': index === 1}">
+                </div>
+                <div class="p-6">
+                  <div class="flex items-center gap-2 mb-3">
+                    <span class="px-3 py-1 rounded-full text-sm bg-[#00FFB2]/10 text-[#00FFB2]">{{ project.category }}</span>
+                  </div>
+                  <h3 class="text-2xl font-semibold text-white mb-2">{{ project.title }}</h3>
+                  <p class="text-white/70 mb-4">{{ project.description }}</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span v-for="(tech, techIndex) in project.technologies" :key="techIndex"
+                          class="px-2 py-1 rounded text-xs bg-[#00FFB2]/10 text-[#00FFB2]">
+                      {{ tech }}
+                    </span>
+                  </div>
+                  <a :href="project.demo" 
+                     class="inline-flex items-center text-[#00FFB2] hover:text-[#00FFB2]/80 transition-colors"
+                     :class="{'hover:scale-105 transform transition-transform': index === 1}">
+                    View Project
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2" viewBox="0 0 20 20" fill="currentColor">
+                      <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pagination Dots -->
+            <div class="flex justify-center gap-2 mt-8">
+              <button 
+                v-for="(_, index) in Math.ceil(projects.length / 3)" 
+                :key="index"
+                @click="goToPage(index)"
+                class="w-3 h-3 rounded-full transition-all duration-300"
+                :class="currentPage === index ? 'bg-[#00FFB2]' : 'bg-[#00FFB2]/20'"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Academic Background Section -->
     <section class="education-section relative w-full py-24 bg-[#0A0A0A]">
       <div class="container mx-auto px-4">
         <div class="max-w-7xl mx-auto">
@@ -116,31 +218,7 @@
       </div>
     </section>
 
-    <!-- 3. Mastered Technologies Section -->
-    <section class="technologies-section relative w-full py-24 bg-[#0A0A0A]">
-      <div class="container mx-auto px-4">
-        <div class="max-w-7xl mx-auto">
-          <!-- Section Header -->
-          <div class="text-center mb-16">
-            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Mastered Technologies</h2>
-            <p class="text-[#00FFB2]/80 text-xl">Technologies and tools I'm currently learning and working with</p>
-          </div>
-
-          <!-- Technologies Grid -->
-          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
-            <div v-for="(tech, index) in technologies" :key="index"
-                 class="technology-card p-4 rounded-xl bg-black/50 border border-[#00FFB2]/20 hover:border-[#00FFB2]/40 transition-all duration-300">
-              <div class="aspect-square flex items-center justify-center mb-3 p-2">
-                <img :src="tech.icon" :alt="tech.name" class="w-10 h-10 object-contain">
-              </div>
-              <p class="text-center text-white text-sm font-medium">{{ tech.name }}</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Certifications Section -->
+    <!-- 5. Certifications Section -->
     <section class="certifications-section relative w-full py-24 bg-[#0A0A0A]">
       <div class="container mx-auto px-4">
         <div class="max-w-7xl mx-auto">
@@ -176,7 +254,7 @@
       </div>
     </section>
 
-    <!-- 5. Research & Publications Section -->
+    <!-- 6. Research & Publications Section -->
     <section class="research-section relative w-full py-24 bg-[#0A0A0A]">
       <div class="container mx-auto px-4">
         <div class="max-w-7xl mx-auto">
@@ -214,49 +292,7 @@
       </div>
     </section>
 
-    <!-- 6. Projects Section -->
-    <section class="projects-section relative w-full py-24 bg-[#0A0A0A]">
-      <div class="container mx-auto px-4">
-        <div class="max-w-7xl mx-auto">
-          <!-- Section Header -->
-          <div class="text-center mb-16">
-            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Featured Projects</h2>
-            <p class="text-[#00FFB2]/80 text-xl">Showcasing my best work and achievements</p>
-          </div>
-
-          <!-- Projects Grid -->
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div v-for="(project, index) in projects" :key="index"
-                 class="project-card group relative overflow-hidden rounded-2xl bg-black/50 border border-[#00FFB2]/20">
-              <div class="aspect-video overflow-hidden">
-                <img :src="project.image" :alt="project.title" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
-              </div>
-              <div class="p-6">
-                <div class="flex items-center gap-2 mb-3">
-                  <span class="px-3 py-1 rounded-full text-sm bg-[#00FFB2]/10 text-[#00FFB2]">{{ project.category }}</span>
-                </div>
-                <h3 class="text-2xl font-semibold text-white mb-2">{{ project.title }}</h3>
-                <p class="text-white/70 mb-4">{{ project.description }}</p>
-                <div class="flex flex-wrap gap-2 mb-4">
-                  <span v-for="(tech, techIndex) in project.technologies" :key="techIndex"
-                        class="px-2 py-1 rounded text-xs bg-[#00FFB2]/10 text-[#00FFB2]">
-                    {{ tech }}
-                  </span>
-                </div>
-                <a :href="project.demo" class="inline-flex items-center text-[#00FFB2] hover:text-[#00FFB2]/80 transition-colors">
-                  View Project
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2" viewBox="0 0 20 20" fill="currentColor">
-                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Call to Action Section -->
+    <!-- 7. Let's Work Together Section -->
     <section class="cta-section relative w-full py-24 bg-[#0A0A0A]">
       <div class="container mx-auto px-4">
         <div class="max-w-4xl mx-auto text-center">
@@ -285,7 +321,7 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, onMounted, onUnmounted, computed } from 'vue'
 import * as THREE from 'three'
 import Navigation from '~/components/Navigation.vue'
 import Footer from '~/components/Footer.vue'
@@ -310,16 +346,48 @@ let windowHalfY = 0
 // Data
 const projects = [
   {
+    title: 'Vocoder Java',
+    description: 'Développement d\'un vocodeur audio en Java avec traitement du signal en temps réel',
+    image: '/projects/vocoder.jpg',
+    category: 'Academic Project',
+    technologies: ['Java', 'Audio Processing', 'Signal Processing'],
+    demo: '#'
+  },
+  {
+    title: 'Site Vitrine Portfolio',
+    description: 'Site web personnel présentant mes compétences et réalisations avec design moderne',
+    image: '/projects/portfolio.jpg',
+    category: 'Web Development',
+    technologies: ['Vue.js', 'Nuxt.js', 'Tailwind CSS'],
+    demo: '#'
+  },
+  {
     title: 'E-commerce Platform',
-    description: 'A full-stack e-commerce solution with real-time inventory management',
+    description: 'Plateforme e-commerce complète avec gestion des stocks et paiement en ligne',
     image: '/projects/ecommerce.jpg',
     category: 'Web Development',
     technologies: ['Vue.js', 'Node.js', 'MongoDB'],
     demo: '#'
   },
   {
+    title: 'Machine Virtuelle Java',
+    description: 'Implémentation d\'une machine virtuelle Java avec gestion de la mémoire et du bytecode',
+    image: '/projects/jvm.jpg',
+    category: 'Academic Project',
+    technologies: ['Java', 'Bytecode', 'Memory Management'],
+    demo: '#'
+  },
+  {
+    title: 'Application JavaFX',
+    description: 'Application de bureau moderne avec interface graphique JavaFX',
+    image: '/projects/javafx.jpg',
+    category: 'Desktop Development',
+    technologies: ['Java', 'JavaFX', 'CSS'],
+    demo: '#'
+  },
+  {
     title: 'AI Dashboard',
-    description: 'Interactive dashboard for AI model monitoring and analytics',
+    description: 'Tableau de bord interactif pour la surveillance et l\'analyse de modèles d\'IA',
     image: '/projects/ai-dashboard.jpg',
     category: 'UI/UX Design',
     technologies: ['React', 'D3.js', 'Python'],
@@ -327,10 +395,26 @@ const projects = [
   },
   {
     title: 'Mobile Banking App',
-    description: 'Secure and user-friendly mobile banking application',
+    description: 'Application bancaire mobile sécurisée et conviviale',
     image: '/projects/banking.jpg',
     category: 'Mobile Development',
     technologies: ['React Native', 'Firebase', 'Redux'],
+    demo: '#'
+  },
+  {
+    title: 'Système de Gestion de Bibliothèque',
+    description: 'Application web pour la gestion d\'une bibliothèque avec prêt de livres',
+    image: '/projects/library.jpg',
+    category: 'Academic Project',
+    technologies: ['Java', 'Spring Boot', 'MySQL'],
+    demo: '#'
+  },
+  {
+    title: 'Jeu de Plateau en Ligne',
+    description: 'Jeu de plateau multijoueur en temps réel avec chat intégré',
+    image: '/projects/game.jpg',
+    category: 'Game Development',
+    technologies: ['Java', 'WebSocket', 'JavaScript'],
     demo: '#'
   }
 ]
@@ -513,6 +597,39 @@ const animate = () => {
   renderer.render(scene, camera)
 }
 
+// Dans la partie script, ajoutez ces refs et méthodes :
+const currentPage = ref(0)
+const autoScrollInterval = ref(null)
+
+const visibleProjects = computed(() => {
+  const start = currentPage.value * 3
+  return projects.slice(start, start + 3)
+})
+
+const nextProject = () => {
+  currentPage.value = (currentPage.value + 1) % Math.ceil(projects.length / 3)
+}
+
+const prevProject = () => {
+  currentPage.value = (currentPage.value - 1 + Math.ceil(projects.length / 3)) % Math.ceil(projects.length / 3)
+}
+
+const goToPage = (page) => {
+  currentPage.value = page
+}
+
+const startAutoScroll = () => {
+  autoScrollInterval.value = setInterval(() => {
+    nextProject()
+  }, 8000)
+}
+
+const stopAutoScroll = () => {
+  if (autoScrollInterval.value) {
+    clearInterval(autoScrollInterval.value)
+  }
+}
+
 onMounted(() => {
   if (process.client) {
     initThreeJS()
@@ -535,6 +652,7 @@ onMounted(() => {
         ease: 'power3.out'
       })
     })
+    startAutoScroll()
   }
 })
 
@@ -553,6 +671,7 @@ onUnmounted(() => {
       particles.geometry.dispose()
       particles.material.dispose()
     }
+    stopAutoScroll()
   }
 })
 </script>

@@ -117,10 +117,10 @@
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] hover:text-white hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
                   Learn More
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <svg class="w-4 h-4 ml-2 transform hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
@@ -140,30 +140,30 @@
                 <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">E-commerce</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Développement de boutiques en ligne performantes et sécurisées pour votre business.
+                  Professional online store development with secure payment and inventory management.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Paiement Sécurisé
+                    Secure Payment
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Gestion des Stocks
+                    Stock Management
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Multi-paiements
+                    Multiple Payment Methods
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] hover:text-white hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2 transform hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
@@ -180,33 +180,33 @@
                   </svg>
                 </div>
                 <!-- Title -->
-                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Sites Vitrines</h4>
+                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Showcase Websites</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Présentation professionnelle de votre activité avec un design moderne et impactant.
+                  Professional presentation of your business with modern and impactful design.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Design Sur Mesure
+                    Custom Design
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Animations Modernes
+                    Modern Animations
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Formulaire de Contact
+                    Contact Form
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] hover:text-white hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2 transform hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
@@ -223,33 +223,33 @@
                   </svg>
                 </div>
                 <!-- Title -->
-                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Applications Web</h4>
+                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Web Applications</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Création d'applications web progressives (PWA) pour une expérience mobile optimale.
+                  Creation of progressive web applications (PWA) for an optimal mobile experience.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Installation Mobile
+                    Mobile Installation
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Mode Hors-ligne
+                    Offline Mode
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Notifications Push
+                    Push Notifications
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] hover:text-white hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2 transform hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
@@ -266,33 +266,33 @@
                   </svg>
                 </div>
                 <!-- Title -->
-                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Refonte de Site</h4>
+                <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Website Redesign</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Modernisation complète de votre site web pour améliorer ses performances et son design.
+                  Complete modernization of your website to improve its performance and design.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Audit Complet
+                    Complete Audit
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Design Moderne
+                    Modern Design
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Optimisation SEO
+                    SEO Optimization
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] hover:text-white hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2 transform hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
@@ -312,30 +312,30 @@
                 <h4 class="text-2xl font-bold text-white mb-4 group-hover:text-[#00FFB2] transition-colors duration-500">Maintenance & Support</h4>
                 <!-- Description -->
                 <p class="text-white/70 text-base mb-6">
-                  Services continus de maintenance et support technique pour votre site web.
+                  Continuous maintenance and technical support services for your website.
                 </p>
                 <!-- Features List -->
                 <ul class="space-y-3 mb-6">
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Mises à jour régulières
+                    Regular Updates
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Support 24/7
+                    24/7 Support
                   </li>
                   <li class="flex items-center text-white/80">
                     <span class="w-2 h-2 bg-[#00FFB2] rounded-full mr-3"></span>
-                    Sauvegardes automatiques
+                    Automatic Backups
                   </li>
                 </ul>
                 <!-- CTA Button -->
                 <NuxtLink 
                   to="/contact"
-                  class="inline-flex items-center text-[#00FFB2] hover:text-white group-hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
+                  class="inline-flex items-center text-[#00FFB2] hover:text-white hover:bg-[#00FFB2] px-6 py-2 rounded-full border border-[#00FFB2] transition-all duration-500"
                 >
-                  En savoir plus
-                  <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  Learn More
+                  <svg class="w-4 h-4 ml-2 transform hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                   </svg>
                 </NuxtLink>
@@ -475,14 +475,11 @@
 
             <!-- Timeline Items -->
             <div class="space-y-24">
-              <!-- Consultation & Analyse -->
+              <!-- Consultation & Analysis -->
               <div class="timeline-item relative flex items-center">
                 <div class="w-1/2 pr-12 text-right">
                   <div class="timeline-content">
-                    <div class="step-number absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-[#00FFB2] flex items-center justify-center text-black font-bold">1</div>
-                    <svg class="w-12 h-12 text-[#00FFB2] mb-4 ml-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                      <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
-                    </svg>
+                    <div class="text-4xl font-bold text-[#00FFB2] mb-4 ml-auto">01</div>
                     <h4 class="text-2xl font-bold text-white mb-2">Consultation & Analysis</h4>
                     <p class="text-white/70">In-depth analysis of your needs and objectives to define the best strategy.</p>
                   </div>
@@ -490,91 +487,49 @@
                 <div class="w-1/2"></div>
               </div>
 
-              <!-- Proposition & Devis -->
+              <!-- Proposal & Quote -->
               <div class="timeline-item relative flex items-center">
                 <div class="w-1/2"></div>
                 <div class="w-1/2 pl-12">
                   <div class="timeline-content">
-                    <div class="step-number absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-[#00FFB2] flex items-center justify-center text-black font-bold">2</div>
-                    <svg class="w-12 h-12 text-[#00FFB2] mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                      <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
-                    </svg>
+                    <div class="text-4xl font-bold text-[#00FFB2] mb-4">02</div>
                     <h4 class="text-2xl font-bold text-white mb-2">Proposal & Quote</h4>
-                    <p class="text-white/70">Development of a detailed proposal and transparent quote.</p>
+                    <p class="text-white/70">Detailed proposal and personalized quote based on your requirements.</p>
                   </div>
                 </div>
               </div>
 
-              <!-- Conception & Maquettes -->
+              <!-- Design & Development -->
               <div class="timeline-item relative flex items-center">
                 <div class="w-1/2 pr-12 text-right">
                   <div class="timeline-content">
-                    <div class="step-number absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-[#00FFB2] flex items-center justify-center text-black font-bold">3</div>
-                    <svg class="w-12 h-12 text-[#00FFB2] mb-4 ml-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                      <path d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
-                    </svg>
-                    <h4 class="text-2xl font-bold text-white mb-2">Design & Mockups</h4>
-                    <p class="text-white/70">Creation of mockups and prototypes to visualize the final design.</p>
+                    <div class="text-4xl font-bold text-[#00FFB2] mb-4 ml-auto">03</div>
+                    <h4 class="text-2xl font-bold text-white mb-2">Design & Development</h4>
+                    <p class="text-white/70">Creation of your website with modern design and optimal user experience.</p>
                   </div>
                 </div>
                 <div class="w-1/2"></div>
               </div>
 
-              <!-- Développement -->
+              <!-- Testing & Launch -->
               <div class="timeline-item relative flex items-center">
                 <div class="w-1/2"></div>
                 <div class="w-1/2 pl-12">
                   <div class="timeline-content">
-                    <div class="step-number absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-[#00FFB2] flex items-center justify-center text-black font-bold">4</div>
-                    <svg class="w-12 h-12 text-[#00FFB2] mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                      <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
-                    </svg>
-                    <h4 class="text-2xl font-bold text-white mb-2">Development</h4>
-                    <p class="text-white/70">Programming and integration of features according to specifications.</p>
+                    <div class="text-4xl font-bold text-[#00FFB2] mb-4">04</div>
+                    <h4 class="text-2xl font-bold text-white mb-2">Testing & Launch</h4>
+                    <p class="text-white/70">Rigorous testing and smooth launch of your website.</p>
                   </div>
                 </div>
               </div>
 
-              <!-- Tests & Ajustements -->
+              <!-- Support & Maintenance -->
               <div class="timeline-item relative flex items-center">
                 <div class="w-1/2 pr-12 text-right">
                   <div class="timeline-content">
-                    <div class="step-number absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-[#00FFB2] flex items-center justify-center text-black font-bold">5</div>
-                    <svg class="w-12 h-12 text-[#00FFB2] mb-4 ml-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                      <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                    </svg>
-                    <h4 class="text-2xl font-bold text-white mb-2">Testing & Adjustments</h4>
-                    <p class="text-white/70">Thorough testing and optimizations to ensure quality.</p>
-                  </div>
-                </div>
-                <div class="w-1/2"></div>
-              </div>
-
-              <!-- Déploiement -->
-              <div class="timeline-item relative flex items-center">
-                <div class="w-1/2"></div>
-                <div class="w-1/2 pl-12">
-                  <div class="timeline-content">
-                    <div class="step-number absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-[#00FFB2] flex items-center justify-center text-black font-bold">6</div>
-                    <svg class="w-12 h-12 text-[#00FFB2] mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                      <path d="M5 12h14M12 5l7 7-7 7"/>
-                    </svg>
-                    <h4 class="text-2xl font-bold text-white mb-2">Deployment</h4>
-                    <p class="text-white/70">Website launch and final configuration.</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Formation & Support -->
-              <div class="timeline-item relative flex items-center">
-                <div class="w-1/2 pr-12 text-right">
-                  <div class="timeline-content">
-                    <div class="step-number absolute left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full bg-[#00FFB2] flex items-center justify-center text-black font-bold">7</div>
-                    <svg class="w-12 h-12 text-[#00FFB2] mb-4 ml-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                      <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-                    </svg>
-                    <h4 class="text-2xl font-bold text-white mb-2">Training & Support</h4>
-                    <p class="text-white/70">Training on usage and continuous support for your website.</p>
+                    <div class="text-4xl font-bold text-[#00FFB2] mb-4 ml-auto">05</div>
+                    <h4 class="text-2xl font-bold text-white mb-2">Support & Maintenance</h4>
+                    <p class="text-white/70">Continuous support and maintenance to ensure optimal performance.</p>
                   </div>
                 </div>
                 <div class="w-1/2"></div>
@@ -777,159 +732,33 @@
 
           <!-- Testimonials Grid -->
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Témoignage 1 -->
+            <!-- Testimonial 1 -->
             <div class="testimonial-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
               <div class="relative z-10">
-                <div class="flex items-center mb-6">
-                  <div class="w-16 h-16 rounded-full bg-[#00FFB2]/10 flex items-center justify-center text-[#00FFB2] text-2xl font-bold mr-4">
-                    JD
-                  </div>
-                  <div>
-                    <h4 class="text-xl font-bold text-white">Jean Dupont</h4>
-                    <p class="text-white/70">Directeur Marketing, TechCorp</p>
-                  </div>
-                </div>
-                <div class="flex mb-4">
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                </div>
                 <blockquote class="text-white/80 mb-4">
-                  "A complete website redesign that transformed our online presence. The result exceeds our expectations in terms of design and performance."
-                </blockquote>
-                <p class="text-[#00FFB2] text-sm">Website Redesign</p>
-              </div>
-            </div>
-
-            <!-- Témoignage 2 -->
-            <div class="testimonial-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
-              <div class="relative z-10">
-                <div class="flex items-center mb-6">
-                  <div class="w-16 h-16 rounded-full bg-[#00FFB2]/10 flex items-center justify-center text-[#00FFB2] text-2xl font-bold mr-4">
-                    ML
-                  </div>
-                  <div>
-                    <h4 class="text-xl font-bold text-white">Marie Laurent</h4>
-                    <p class="text-white/70">Fondatrice, FashionBrand</p>
-                  </div>
-                </div>
-                <div class="flex mb-4">
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                </div>
-                <blockquote class="text-white/80 mb-4">
-                  "Our online store has seen a 150% increase in sales after implementation. The interface is intuitive and the support is exceptional."
-                </blockquote>
-                <p class="text-[#00FFB2] text-sm">E-commerce Creation</p>
-              </div>
-            </div>
-
-            <!-- Témoignage 3 -->
-            <div class="testimonial-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
-              <div class="relative z-10">
-                <div class="flex items-center mb-6">
-                  <div class="w-16 h-16 rounded-full bg-[#00FFB2]/10 flex items-center justify-center text-[#00FFB2] text-2xl font-bold mr-4">
-                    PL
-                  </div>
-                  <div>
-                    <h4 class="text-xl font-bold text-white">Pierre Lambert</h4>
-                    <p class="text-white/70">CEO, StartupTech</p>
-                  </div>
-                </div>
-                <div class="flex mb-4">
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                </div>
-                <blockquote class="text-white/80 mb-4">
-                  "The web application developed has revolutionized our work process. Performance, design, and functionality are all there."
-                </blockquote>
-                <p class="text-[#00FFB2] text-sm">Web Application</p>
-              </div>
-            </div>
-
-            <!-- Témoignage 4 -->
-            <div class="testimonial-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
-              <div class="relative z-10">
-                <div class="flex items-center mb-6">
-                  <div class="w-16 h-16 rounded-full bg-[#00FFB2]/10 flex items-center justify-center text-[#00FFB2] text-2xl font-bold mr-4">
-                    SM
-                  </div>
-                  <div>
-                    <h4 class="text-xl font-bold text-white">Sophie Martin</h4>
-                    <p class="text-white/70">Directrice Artistique, DesignStudio</p>
-                  </div>
-                </div>
-                <div class="flex mb-4">
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                </div>
-                <blockquote class="text-white/80 mb-4">
-                  "The design of our showcase website is exactly what we were looking for. Creative, modern, and perfectly aligned with our image."
+                  "The team created a stunning website that perfectly represents our brand. The attention to detail and professionalism were impressive."
                 </blockquote>
                 <p class="text-[#00FFB2] text-sm">Showcase Website</p>
               </div>
             </div>
 
-            <!-- Témoignage 5 -->
+            <!-- Testimonial 2 -->
             <div class="testimonial-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
               <div class="relative z-10">
-                <div class="flex items-center mb-6">
-                  <div class="w-16 h-16 rounded-full bg-[#00FFB2]/10 flex items-center justify-center text-[#00FFB2] text-2xl font-bold mr-4">
-                    AL
-                  </div>
-                  <div>
-                    <h4 class="text-xl font-bold text-white">Alexandre Leroy</h4>
-                    <p class="text-white/70">Gérant, RestaurantGourmet</p>
-                  </div>
-                </div>
-                <div class="flex mb-4">
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                </div>
-                <blockquote class="text-white/80 mb-4">
-                  "The online booking system has significantly improved our management. Simple, effective, and perfectly integrated."
-                </blockquote>
-                <p class="text-[#00FFB2] text-sm">Web Application</p>
-              </div>
-            </div>
-
-            <!-- Témoignage 6 -->
-            <div class="testimonial-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
-              <div class="relative z-10">
-                <div class="flex items-center mb-6">
-                  <div class="w-16 h-16 rounded-full bg-[#00FFB2]/10 flex items-center justify-center text-[#00FFB2] text-2xl font-bold mr-4">
-                    CL
-                  </div>
-                  <div>
-                    <h4 class="text-xl font-bold text-white">Camille Leclerc</h4>
-                    <p class="text-white/70">Fondatrice, EcoShop</p>
-                  </div>
-                </div>
-                <div class="flex mb-4">
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-5 h-5 text-[#00FFB2]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                </div>
                 <blockquote class="text-white/80 mb-4">
                   "Our online store was created with special attention to our ecological values. The result perfectly aligns with our vision."
                 </blockquote>
                 <p class="text-[#00FFB2] text-sm">E-commerce</p>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card group relative p-8 border border-white/10 rounded-2xl overflow-hidden bg-black/20 backdrop-blur-sm hover:bg-[#00FFB2]/5 transition-all duration-500">
+              <div class="relative z-10">
+                <blockquote class="text-white/80 mb-4">
+                  "The web application developed for our business has significantly improved our operational efficiency. A real game-changer!"
+                </blockquote>
+                <p class="text-[#00FFB2] text-sm">Web Application</p>
               </div>
             </div>
           </div>
@@ -959,7 +788,7 @@
                 class="w-full px-6 py-4 text-left flex items-center justify-between focus:outline-none"
                 @click="toggleFaq(0)"
               >
-                <span class="text-lg font-medium text-white">What are the development timelines?</span>
+                <span class="text-lg font-medium text-white">How long does it take to create a website?</span>
                 <svg 
                   class="w-6 h-6 text-[#00FFB2] transform transition-transform duration-300"
                   :class="{ 'rotate-180': activeFaq === 0 }"
@@ -976,9 +805,7 @@
                 :class="{ 'max-h-0': activeFaq !== 0, 'max-h-96 pb-4': activeFaq === 0 }"
               >
                 <p class="text-white/70">
-                  Timelines vary depending on project complexity. A simple showcase website typically takes 2-3 weeks, 
-                  while a complete e-commerce site may require 2-3 months. We establish a detailed schedule at the start 
-                  of the project and keep you informed of progress.
+                  The development time varies depending on the complexity and features of your project. A simple showcase website typically takes 2-4 weeks, while an e-commerce site may require 6-8 weeks. We'll provide you with a detailed timeline during our initial consultation.
                 </p>
               </div>
             </div>
@@ -989,7 +816,7 @@
                 class="w-full px-6 py-4 text-left flex items-center justify-between focus:outline-none"
                 @click="toggleFaq(1)"
               >
-                <span class="text-lg font-medium text-white">How are rates calculated?</span>
+                <span class="text-lg font-medium text-white">What is your pricing structure?</span>
                 <svg 
                   class="w-6 h-6 text-[#00FFB2] transform transition-transform duration-300"
                   :class="{ 'rotate-180': activeFaq === 1 }"
@@ -1006,9 +833,7 @@
                 :class="{ 'max-h-0': activeFaq !== 1, 'max-h-96 pb-4': activeFaq === 1 }"
               >
                 <p class="text-white/70">
-                  Our rates are based on project complexity, required features, and estimated development time. 
-                  We offer packages adapted to different budgets, with the possibility to customize services 
-                  according to your specific needs.
+                  Our pricing is based on the specific requirements of your project. We offer custom quotes after understanding your needs. This ensures you only pay for the features and services you actually need.
                 </p>
               </div>
             </div>
@@ -1019,7 +844,7 @@
                 class="w-full px-6 py-4 text-left flex items-center justify-between focus:outline-none"
                 @click="toggleFaq(2)"
               >
-                <span class="text-lg font-medium text-white">What maintenance services do you offer?</span>
+                <span class="text-lg font-medium text-white">Do you provide hosting services?</span>
                 <svg 
                   class="w-6 h-6 text-[#00FFB2] transform transition-transform duration-300"
                   :class="{ 'rotate-180': activeFaq === 2 }"
@@ -1036,9 +861,7 @@
                 :class="{ 'max-h-0': activeFaq !== 2, 'max-h-96 pb-4': activeFaq === 2 }"
               >
                 <p class="text-white/70">
-                  We offer different levels of maintenance: regular updates, automatic backups, 
-                  security monitoring, technical support, and performance optimization. These services can be 
-                  included in a monthly or annual maintenance contract.
+                  Yes, we offer reliable and secure hosting solutions. We can either host your website on our servers or help you set up hosting with a provider of your choice. Our hosting packages include regular backups, security updates, and technical support.
                 </p>
               </div>
             </div>
@@ -1049,7 +872,7 @@
                 class="w-full px-6 py-4 text-left flex items-center justify-between focus:outline-none"
                 @click="toggleFaq(3)"
               >
-                <span class="text-lg font-medium text-white">How does the creation process work?</span>
+                <span class="text-lg font-medium text-white">What happens after the website is launched?</span>
                 <svg 
                   class="w-6 h-6 text-[#00FFB2] transform transition-transform duration-300"
                   :class="{ 'rotate-180': activeFaq === 3 }"
@@ -1066,9 +889,7 @@
                 :class="{ 'max-h-0': activeFaq !== 3, 'max-h-96 pb-4': activeFaq === 3 }"
               >
                 <p class="text-white/70">
-                  Our process includes several steps: initial consultation, needs analysis, detailed proposal, 
-                  mockup design, development, testing, and deployment. You are involved at each stage to 
-                  ensure a result that meets your expectations.
+                  After launch, we provide comprehensive support and maintenance services. This includes regular updates, security monitoring, performance optimization, and technical support. We also offer training sessions to help you manage your website effectively.
                 </p>
               </div>
             </div>
@@ -1096,39 +917,7 @@
                 :class="{ 'max-h-0': activeFaq !== 4, 'max-h-96 pb-4': activeFaq === 4 }"
               >
                 <p class="text-white/70">
-                  Yes, we integrate an intuitive content management system (CMS) that allows you to easily modify 
-                  texts, images, and other elements of your website. We train you in its use and remain 
-                  available for any assistance.
-                </p>
-              </div>
-            </div>
-
-            <!-- Question 6 -->
-            <div class="faq-item border border-white/10 rounded-xl overflow-hidden bg-black/20 backdrop-blur-sm">
-              <button 
-                class="w-full px-6 py-4 text-left flex items-center justify-between focus:outline-none"
-                @click="toggleFaq(5)"
-              >
-                <span class="text-lg font-medium text-white">What SEO services do you offer?</span>
-                <svg 
-                  class="w-6 h-6 text-[#00FFB2] transform transition-transform duration-300"
-                  :class="{ 'rotate-180': activeFaq === 5 }"
-                  viewBox="0 0 24 24" 
-                  fill="none" 
-                  stroke="currentColor" 
-                  stroke-width="2"
-                >
-                  <path d="M19 9l-7 7-7-7"/>
-                </svg>
-              </button>
-              <div 
-                class="px-6 overflow-hidden transition-all duration-300"
-                :class="{ 'max-h-0': activeFaq !== 5, 'max-h-96 pb-4': activeFaq === 5 }"
-              >
-                <p class="text-white/70">
-                  We offer complete SEO optimization including technical audit, keyword research, 
-                  content optimization, site structure, loading speed, and performance monitoring. 
-                  Regular reports allow you to track your SEO progress.
+                  Yes, we integrate an intuitive content management system (CMS) that allows you to easily modify texts, images, and other elements of your website. We train you in its use and remain available for any assistance.
                 </p>
               </div>
             </div>
@@ -1137,53 +926,24 @@
       </div>
     </section>
 
-    <!-- Section Appel à l'Action -->
-    <section class="cta-section relative w-full py-32 bg-gradient-to-b from-[#0A0A0A] to-black">
+    <!-- Let's Work Together Section -->
+    <section class="cta-section relative w-full py-24 bg-[#0A0A0A]">
       <div class="container mx-auto px-4">
         <div class="max-w-4xl mx-auto text-center">
-          <!-- Section Header -->
-          <div class="section-header mb-16">
-            <div class="border-section">
-              <h3 class="text-base md:text-lg font-light text-[#00FFB2] tracking-wider">
-                07/ <span class="ml-2">Let's Take Action</span>
-              </h3>
-              <div class="border-bottom mt-4"></div>
-            </div>
-          </div>
-
-          <!-- CTA Content -->
-          <div class="space-y-8">
-            <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-              Ready to Bring Your Project to Life?
-            </h2>
-            <p class="text-xl text-white/80 max-w-2xl mx-auto">
-              Contact us now to discuss your project and get a custom quote.
+          <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Let's Work Together</h2>
+          <p class="text-[#00FFB2]/80 text-xl mb-8">
+            Have a project in mind? I'd love to hear about it. Let's create something amazing together.
             </p>
-            
-            <!-- CTA Button -->
-            <div class="mt-12">
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
               <NuxtLink 
                 to="/contact"
-                class="inline-flex items-center px-12 py-5 bg-[#00FFB2] text-black text-lg font-medium rounded-full hover:bg-[#00FFB2]/90 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-[#00FFB2]/20"
+              class="px-8 py-3 rounded-full bg-[#00FFB2] text-black font-medium hover:bg-[#00FFB2]/80 transition-all duration-300"
               >
-                Contact Us
-                <svg 
-                  class="w-6 h-6 ml-3 transform group-hover:translate-x-1 transition-transform" 
-                  viewBox="0 0 24 24" 
-                  fill="none" 
-                  stroke="currentColor" 
-                  stroke-width="2"
-                >
-                  <path d="M5 12h14M12 5l7 7-7 7"/>
-                </svg>
+              Contact Me
               </NuxtLink>
             </div>
           </div>
         </div>
-      </div>
-
-      <!-- Background Pattern -->
-      <div class="absolute inset-0 bg-[url('/grid.svg')] bg-repeat opacity-5"></div>
     </section>
 
     <!-- Footer -->
